@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" role="img" aria-labelledby="t2 d2">
+  <title id="t2">Pilares</title>
+  <desc id="d2">Algoritmos e Sistemas, Web e Engenharia, Dados e Inovação.</desc>
+  <g transform="translate(0,0)">
+    <rect x="0.5" y="0.5" width="289" height="219" rx="12" fill="#0D1117" stroke="#30363D" stroke-width="1"/>
+    <rect x="22" y="24" width="36" height="36" rx="8" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+    <text x="40" y="47" text-anchor="middle" font-family="'Fira Code', monospace" font-size="13" font-weight="500" fill="#38BDF8">{ }</text>
+    <text x="22" y="92" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="700" fill="#F0F6FC">Algoritmos &amp; Sistemas</text>
+    <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#8B949E">
+      <text x="22" y="118">Desenvolvimento em C, C++ e</text>
+      <text x="22" y="138">Python com foco em Estruturas de</text>
+      <text x="22" y="158">Dados, POO e arquitetura MVC.</text>
+    </g>
+    <text x="22" y="198" font-family="'Fira Code', monospace" font-size="12" fill="#3B82F6">// fundamentos</text>
+  </g>
+  <g transform="translate(305,0)">
+    <rect x="0.5" y="0.5" width="289" height="219" rx="12" fill="#0D1117" stroke="#30363D" stroke-width="1"/>
+    <rect x="22" y="24" width="36" height="36" rx="8" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+    <text x="40" y="47" text-anchor="middle" font-family="'Fira Code', monospace" font-size="13" font-weight="500" fill="#38BDF8">&lt;/&gt;</text>
+    <text x="22" y="92" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="700" fill="#F0F6FC">Web &amp; Engenharia</text>
+    <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#8B949E">
+      <text x="22" y="118">Criação de aplicações web</text>
+      <text x="22" y="138">modernas, versionamento com</text>
+      <text x="22" y="158">Git/GitHub, requisitos de software</text>
+      <text x="22" y="178">e modelagem BPMN.</text>
+    </g>
+    <text x="22" y="205" font-family="'Fira Code', monospace" font-size="12" fill="#3B82F6">// engenharia</text>
+  </g>
+  <g transform="translate(610,0)">
+    <rect x="0.5" y="0.5" width="289" height="219" rx="12" fill="#0D1117" stroke="#30363D" stroke-width="1"/>
+    <rect x="22" y="24" width="36" height="36" rx="8" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+    <text x="40" y="47" text-anchor="middle" font-family="'Fira Code', monospace" font-size="13" font-weight="500" fill="#38BDF8">[ ]</text>
+    <text x="22" y="92" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="700" fill="#F0F6FC">Dados &amp; Inovação</text>
+    <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#8B949E">
+      <text x="22" y="118">Tratamento e análise de dados,</text>
+      <text x="22" y="138">aplicação prática de IA</text>
+      <text x="22" y="158">Generativa e tecnologia voltada a</text>
+      <text x="22" y="178">problemas reais.</text>
+    </g>
+    <text x="22" y="205" font-family="'Fira Code', monospace" font-size="12" fill="#3B82F6">// dados</text>
+  </g>
+</svg>

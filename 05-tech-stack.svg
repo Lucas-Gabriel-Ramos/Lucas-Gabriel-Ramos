@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 185" role="img" aria-labelledby="t5 d5">
+  <title id="t5">Tech stack</title>
+  <desc id="d5">Linguagens, Web e Interface, Dados e Modelagem, Ferramentas e Ambiente.</desc>
+  <rect x="0.5" y="0.5" width="899" height="184" rx="12" fill="#0D1117" stroke="#30363D" stroke-width="1"/>
+  <g stroke="#21262D" stroke-width="1">
+    <line x1="28" y1="56" x2="872" y2="56"/><line x1="28" y1="94" x2="872" y2="94"/><line x1="28" y1="132" x2="872" y2="132"/>
+  </g>
+  <circle cx="32" cy="36" r="4" fill="#3B82F6"/><text x="44" y="41" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" fill="#F0F6FC">Linguagens</text>
+  <g font-family="'Fira Code', monospace" font-size="12" fill="#38BDF8">
+    <rect x="230" y="22" width="31" height="28" rx="14" fill="#161B22" stroke="#30363D"/><text x="242" y="40">C</text>
+    <rect x="271" y="22" width="46" height="28" rx="14" fill="#161B22" stroke="#30363D"/><text x="283" y="40">C++</text>
+    <rect x="327" y="22" width="67" height="28" rx="14" fill="#161B22" stroke="#30363D"/><text x="339" y="40">Python</text>
+    <rect x="404" y="22" width="96" height="28" rx="14" fill="#161B22" stroke="#30363D"/><text x="416" y="40">JavaScript</text>
+  </g>
+  <circle cx="32" cy="74" r="4" fill="#3B82F6"/><text x="44" y="79" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" fill="#F0F6FC">Web &amp; Interface</text>
+  <g font-family="'Fira Code', monospace" font-size="12" fill="#38BDF8">
+    <rect x="230" y="60" width="60" height="28" rx="14" fill="#161B22" stroke="#30363D"/><text x="242" y="78">HTML5</text>
+    <rect x="300" y="60" width="53" height="28" rx="14" fill="#161B22" stroke="#30363D"/><text x="312" y="78">CSS3</text>
+    <rect x="363" y="60" width="74" height="28" rx="14" fill="#161B22" stroke="#30363D"/><text x="375" y="78">Tkinter</text>
+  </g>
+  <circle cx="32" cy="112" r="4" fill="#3B82F6"/><text x="44" y="117" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" fill="#F0F6FC">Dados &amp; Modelagem</text>
+  <g font-family="'Fira Code', monospace" font-size="12" fill="#38BDF8">
+    <rect x="230" y="98" width="46" height="28" rx="14" fill="#161B22" stroke="#30363D"/><text x="242" y="116">SQL</text>
+    <rect x="286" y="98" width="60" height="28" rx="14" fill="#161B22" stroke="#30363D"/><text x="298" y="116">NoSQL</text>
+    <rect x="356" y="98" width="125" height="28" rx="14" fill="#161B22" stroke="#30363D"/><text x="368" y="116">BPMN (Camunda)</text>
+    <rect x="491" y="98" width="46" height="28" rx="14" fill="#161B22" stroke="#30363D"/><text x="503" y="116">UML</text>
+  </g>
+  <circle cx="32" cy="150" r="4" fill="#3B82F6"/><text x="44" y="155" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" fill="#F0F6FC">Ferramentas &amp; Ambiente</text>
+  <g font-family="'Fira Code', monospace" font-size="12" fill="#38BDF8">
+    <rect x="230" y="136" width="46" height="28" rx="14" fill="#161B22" stroke="#30363D"/><text x="242" y="154">Git</text>
+    <rect x="286" y="136" width="67" height="28" rx="14" fill="#161B22" stroke="#30363D"/><text x="298" y="154">GitHub</text>
+    <rect x="363" y="136" width="168" height="28" rx="14" fill="#161B22" stroke="#30363D"/><text x="375" y="154">Linux / Ubuntu (WSL)</text>
+    <rect x="541" y="136" width="74" height="28" rx="14" fill="#161B22" stroke="#30363D"/><text x="553" y="154">VS Code</text>
+  </g>
+</svg>
